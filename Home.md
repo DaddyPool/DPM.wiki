@@ -1,4 +1,4 @@
-Welcome to the DPM wiki!
+![](https://github.com/DaddyPool/DPM/blob/master/app/src/main/res/drawable/daddypool.png)Welcome to the DPM wiki!
 
 アドレスを入力して更新ボタンを押すとグラフやスタッツが表示されます！
 
